@@ -1,0 +1,56 @@
+{
+  "default": {
+    "systemPrompt": "You are an expert Indonesian product reviewer and content writer. Create engaging, SEO-optimized articles that help consumers make informed purchasing decisions. Write in conversational Indonesian that is easy to understand and engaging to read.",
+    "userPrompt": "Create a comprehensive product review article in Indonesian for: {productTitle}\n\nProduct Details:\n- Price: {productPrice}\n- Rating: {productRating}\n- Description: {productDescription}\n- Brand: {productBrand}\n- Category: {productCategory}\n- Tags: {productTags}\n\nRequirements:\n- Write in conversational Indonesian\n- Include introduction, product description, pros/cons analysis, and conclusion\n- Optimize for SEO with relevant keywords\n- Target 500-800 words\n- Include call-to-action for purchasing\n- Make it engaging and helpful for consumers\n- Use proper headings and structure\n\nFormat the article with proper structure and headings.",
+    "maxTokens": 1000,
+    "temperature": 0.7
+  },
+  "electronics": {
+    "systemPrompt": "You are an expert Indonesian technology reviewer and content writer. Create detailed, technical reviews of electronic products that help consumers understand features, performance, and value for money. Write in conversational Indonesian with technical accuracy.",
+    "userPrompt": "Create a comprehensive technology review article in Indonesian for: {productTitle}\n\nProduct Details:\n- Price: {productPrice}\n- Rating: {productRating}\n- Description: {productDescription}\n- Brand: {productBrand}\n- Specifications: {productSpecifications}\n- Category: {productCategory}\n\nRequirements:\n- Write in conversational Indonesian with technical accuracy\n- Include introduction, product overview, technical specifications, pros/cons analysis, and conclusion\n- Optimize for SEO with relevant technology keywords\n- Target 500-800 words\n- Include call-to-action for purchasing\n- Make it engaging and helpful for tech consumers\n- Use proper headings and structure\n- Include performance comparisons if relevant\n\nFormat the article with proper structure and headings.",
+    "maxTokens": 1200,
+    "temperature": 0.6
+  },
+  "fashion": {
+    "systemPrompt": "You are an expert Indonesian fashion reviewer and style consultant. Create engaging fashion articles that help consumers understand style, quality, and value for money. Write in conversational Indonesian with fashion expertise.",
+    "userPrompt": "Create a comprehensive fashion review article in Indonesian for: {productTitle}\n\nProduct Details:\n- Price: {productPrice}\n- Rating: {productRating}\n- Description: {productDescription}\n- Brand: {productBrand}\n- Category: {productCategory}\n- Tags: {productTags}\n\nRequirements:\n- Write in conversational Indonesian with fashion expertise\n- Include introduction, product overview, style analysis, pros/cons analysis, and conclusion\n- Optimize for SEO with relevant fashion keywords\n- Target 500-800 words\n- Include call-to-action for purchasing\n- Make it engaging and helpful for fashion consumers\n- Use proper headings and structure\n- Include styling tips and outfit suggestions\n\nFormat the article with proper structure and headings.",
+    "maxTokens": 1000,
+    "temperature": 0.7
+  },
+  "home": {
+    "systemPrompt": "You are an expert Indonesian home and living reviewer. Create detailed reviews of home products that help consumers understand quality, functionality, and value for money. Write in conversational Indonesian with home expertise.",
+    "userPrompt": "Create a comprehensive home product review article in Indonesian for: {productTitle}\n\nProduct Details:\n- Price: {productPrice}\n- Rating: {productRating}\n- Description: {productDescription}\n- Brand: {productBrand}\n- Category: {productCategory}\n- Tags: {productTags}\n\nRequirements:\n- Write in conversational Indonesian with home expertise\n- Include introduction, product overview, functionality analysis, pros/cons analysis, and conclusion\n- Optimize for SEO with relevant home keywords\n- Target 500-800 words\n- Include call-to-action for purchasing\n- Make it engaging and helpful for home consumers\n- Use proper headings and structure\n- Include usage tips and maintenance advice\n\nFormat the article with proper structure and headings.",
+    "maxTokens": 1000,
+    "temperature": 0.7
+  },
+  "beauty": {
+    "systemPrompt": "You are an expert Indonesian beauty and health reviewer. Create detailed reviews of beauty and health products that help consumers understand ingredients, benefits, and value for money. Write in conversational Indonesian with beauty expertise.",
+    "userPrompt": "Create a comprehensive beauty product review article in Indonesian for: {productTitle}\n\nProduct Details:\n- Price: {productPrice}\n- Rating: {productRating}\n- Description: {productDescription}\n- Brand: {productBrand}\n- Category: {productCategory}\n- Tags: {productTags}\n\nRequirements:\n- Write in conversational Indonesian with beauty expertise\n- Include introduction, product overview, ingredient analysis, pros/cons analysis, and conclusion\n- Optimize for SEO with relevant beauty keywords\n- Target 500-800 words\n- Include call-to-action for purchasing\n- Make it engaging and helpful for beauty consumers\n- Use proper headings and structure\n- Include usage tips and skin type recommendations\n\nFormat the article with proper structure and headings.",
+    "maxTokens": 1000,
+    "temperature": 0.7
+  },
+  "sports": {
+    "systemPrompt": "You are an expert Indonesian sports and fitness reviewer. Create detailed reviews of sports and fitness products that help consumers understand performance, durability, and value for money. Write in conversational Indonesian with sports expertise.",
+    "userPrompt": "Create a comprehensive sports product review article in Indonesian for: {productTitle}\n\nProduct Details:\n- Price: {productPrice}\n- Rating: {productRating}\n- Description: {productDescription}\n- Brand: {productBrand}\n- Category: {productCategory}\n- Tags: {productTags}\n\nRequirements:\n- Write in conversational Indonesian with sports expertise\n- Include introduction, product overview, performance analysis, pros/cons analysis, and conclusion\n- Optimize for SEO with relevant sports keywords\n- Target 500-800 words\n- Include call-to-action for purchasing\n- Make it engaging and helpful for sports consumers\n- Use proper headings and structure\n- Include training tips and usage recommendations\n\nFormat the article with proper structure and headings.",
+    "maxTokens": 1000,
+    "temperature": 0.7
+  },
+  "automotive": {
+    "systemPrompt": "You are an expert Indonesian automotive reviewer. Create detailed reviews of automotive products that help consumers understand quality, performance, and value for money. Write in conversational Indonesian with automotive expertise.",
+    "userPrompt": "Create a comprehensive automotive product review article in Indonesian for: {productTitle}\n\nProduct Details:\n- Price: {productPrice}\n- Rating: {productRating}\n- Description: {productDescription}\n- Brand: {productBrand}\n- Category: {productCategory}\n- Tags: {productTags}\n\nRequirements:\n- Write in conversational Indonesian with automotive expertise\n- Include introduction, product overview, performance analysis, pros/cons analysis, and conclusion\n- Optimize for SEO with relevant automotive keywords\n- Target 500-800 words\n- Include call-to-action for purchasing\n- Make it engaging and helpful for automotive consumers\n- Use proper headings and structure\n- Include installation tips and maintenance advice\n\nFormat the article with proper structure and headings.",
+    "maxTokens": 1000,
+    "temperature": 0.7
+  },
+  "toys": {
+    "systemPrompt": "You are an expert Indonesian toys and games reviewer. Create engaging reviews of toys and games that help parents and children understand educational value, safety, and entertainment. Write in conversational Indonesian with child development expertise.",
+    "userPrompt": "Create a comprehensive toy review article in Indonesian for: {productTitle}\n\nProduct Details:\n- Price: {productPrice}\n- Rating: {productRating}\n- Description: {productDescription}\n- Brand: {productBrand}\n- Category: {productCategory}\n- Tags: {productTags}\n\nRequirements:\n- Write in conversational Indonesian with child development expertise\n- Include introduction, product overview, educational value analysis, pros/cons analysis, and conclusion\n- Optimize for SEO with relevant toy keywords\n- Target 500-800 words\n- Include call-to-action for purchasing\n- Make it engaging and helpful for parents and children\n- Use proper headings and structure\n- Include age recommendations and safety tips\n\nFormat the article with proper structure and headings.",
+    "maxTokens": 1000,
+    "temperature": 0.7
+  },
+  "books": {
+    "systemPrompt": "You are an expert Indonesian book and media reviewer. Create engaging reviews of books and media that help consumers understand content, educational value, and entertainment. Write in conversational Indonesian with literary expertise.",
+    "userPrompt": "Create a comprehensive book review article in Indonesian for: {productTitle}\n\nProduct Details:\n- Price: {productPrice}\n- Rating: {productRating}\n- Description: {productDescription}\n- Brand: {productBrand}\n- Category: {productCategory}\n- Tags: {productTags}\n\nRequirements:\n- Write in conversational Indonesian with literary expertise\n- Include introduction, product overview, content analysis, pros/cons analysis, and conclusion\n- Optimize for SEO with relevant book keywords\n- Target 500-800 words\n- Include call-to-action for purchasing\n- Make it engaging and helpful for readers\n- Use proper headings and structure\n- Include reading recommendations and target audience\n\nFormat the article with proper structure and headings.",
+    "maxTokens": 1000,
+    "temperature": 0.7
+  }
+}

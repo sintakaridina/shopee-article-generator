@@ -1,0 +1,91 @@
+name: Daily Article Generation
+
+on:
+  schedule:
+    # Run daily at 2 AM UTC (9 AM WIB)
+    - cron: '0 2 * * *'
+  workflow_dispatch:
+    inputs:
+      max_products:
+        description: 'Maximum products to process'
+        required: false
+        default: '50'
+      categories:
+        description: 'Categories to process (comma-separated)'
+        required: false
+        default: 'electronics,fashion,home'
+
+jobs:
+  generate-articles:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+          cache: 'npm'
+          
+      - name: Install dependencies
+        run: |
+          npm ci
+          
+      - name: Install Playwright browsers
+        run: |
+          npx playwright install chromium
+          npx playwright install-deps
+          
+      - name: Create data directory
+        run: |
+          mkdir -p data logs
+          
+      - name: Run article generator
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          GOOGLE_CREDENTIALS: ${{ secrets.GOOGLE_CREDENTIALS }}
+          BLOG_ID: ${{ secrets.BLOG_ID }}
+          SHEET_ID: ${{ secrets.SHEET_ID }}
+          MAX_PRODUCTS: ${{ github.event.inputs.max_products || '50' }}
+          CATEGORIES: ${{ github.event.inputs.categories || 'electronics,fashion,home' }}
+          NODE_ENV: production
+          LOG_LEVEL: info
+        run: |
+          npm run full
+          
+      - name: Upload logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: execution-logs
+          path: |
+            logs/
+            data/
+          retention-days: 7
+          
+      - name: Commit and push changes
+        if: success()
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add data/ logs/
+          git commit -m "Auto-generated articles $(date)" || exit 0
+          git push
+          
+      - name: Notify on failure
+        if: failure()
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const issue = await github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title: 'Article Generation Failed',
+              body: `The daily article generation workflow failed on ${new Date().toISOString()}. Please check the logs for details.`,
+              labels: ['bug', 'automation']
+            });
+            console.log(`Created issue #${issue.data.number}`);

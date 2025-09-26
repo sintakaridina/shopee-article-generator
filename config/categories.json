@@ -1,0 +1,50 @@
+{
+  "electronics": {
+    "name": "Electronics",
+    "keywords": ["gadget", "electronic", "tech", "smartphone", "laptop", "headphone"],
+    "maxProducts": 20,
+    "searchTerms": ["smartphone", "laptop", "headphone", "tablet", "smartwatch", "camera", "speaker", "keyboard", "mouse", "monitor"]
+  },
+  "fashion": {
+    "name": "Fashion",
+    "keywords": ["clothing", "fashion", "style", "apparel", "outfit", "dress", "shirt"],
+    "maxProducts": 15,
+    "searchTerms": ["dress", "shirt", "shoes", "bag", "watch", "jewelry", "hat", "jacket", "pants", "skirt"]
+  },
+  "home": {
+    "name": "Home & Living",
+    "keywords": ["home", "living", "furniture", "decoration", "kitchen", "bedroom"],
+    "maxProducts": 12,
+    "searchTerms": ["furniture", "decoration", "kitchen", "bedroom", "bathroom", "garden", "lighting", "storage", "cleaning", "organization"]
+  },
+  "beauty": {
+    "name": "Beauty & Health",
+    "keywords": ["beauty", "health", "skincare", "makeup", "cosmetics", "personal care"],
+    "maxProducts": 18,
+    "searchTerms": ["skincare", "makeup", "shampoo", "soap", "perfume", "vitamin", "supplement", "fitness", "massage", "hair care"]
+  },
+  "sports": {
+    "name": "Sports & Outdoors",
+    "keywords": ["sports", "outdoor", "fitness", "exercise", "equipment", "gear"],
+    "maxProducts": 10,
+    "searchTerms": ["fitness", "running", "cycling", "swimming", "football", "basketball", "tennis", "yoga", "hiking", "camping"]
+  },
+  "automotive": {
+    "name": "Automotive",
+    "keywords": ["automotive", "car", "vehicle", "accessories", "parts", "maintenance"],
+    "maxProducts": 8,
+    "searchTerms": ["car accessories", "car parts", "car care", "motorcycle", "bicycle", "tires", "battery", "oil", "tools", "safety"]
+  },
+  "toys": {
+    "name": "Toys & Games",
+    "keywords": ["toys", "games", "children", "kids", "educational", "entertainment"],
+    "maxProducts": 12,
+    "searchTerms": ["toys", "games", "puzzle", "doll", "action figure", "board game", "video game", "educational", "outdoor toys", "collectibles"]
+  },
+  "books": {
+    "name": "Books & Media",
+    "keywords": ["books", "media", "education", "entertainment", "reading", "learning"],
+    "maxProducts": 10,
+    "searchTerms": ["books", "novel", "education", "children books", "cookbook", "magazine", "comic", "manga", "stationery", "art supplies"]
+  }
+}

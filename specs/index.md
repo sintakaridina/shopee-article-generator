@@ -8,7 +8,7 @@
 ## Feature Status Dashboard
 
 ### Active Features (In Development)
-Currently no active features.
+- [feat-001-shopee-article-generator](active/feat-001-shopee-article-generator/spec.md) - Shopee Article Generator System
 
 ### Completed Features
 Currently no completed features.
@@ -23,13 +23,13 @@ Currently no backlog features.
 - ⚙️ [Modify Configuration](../.sdd/config.json)
 
 ## Statistics
-- **Total Features**: 0
-- **Active**: 0
+- **Total Features**: 1
+- **Active**: 1
 - **Completed**: 0
 - **Backlog**: 0
 
 ## Recent Activity
-No recent activity.
+- **2024-09-26**: Created feat-001-shopee-article-generator specification
 
 ---
-Last updated: 2024-09-19
+Last updated: 2024-09-26
